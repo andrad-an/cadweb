@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+
+{% block titulo_conteudo %} Detalhes da Categoria {% endblock %}
+
+{% block conteudo %}
+
+    <div class="form-group">
+        <label for="id_categoria">ID:</label>
+        <input type="text" id="id_categoria" class="form-control" value="{{ categoria.id }}" readonly>
+    </div>
+
+    <div class="form-group mt-2">
+        <label for="nome_categoria">Nome:</label>
+        <input type="text" id="nome_categoria" class="form-control" value="{{ categoria.nome }}" readonly>
+    </div>
+
+    <div class="form-group mt-2">
+        <label for="ordem_categoria">Ordem:</label>
+        <input type="text" id="ordem_categoria" class="form-control" value="{{ categoria.ordem }}" readonly>
+    </div>
+
+    <a href="{% url 'categoria' %}" class="btn btn-secondary mt-4">Voltar</a>
+
+{% endblock %}
