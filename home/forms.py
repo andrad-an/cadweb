@@ -22,3 +22,4 @@ class CategoriaForm(forms.ModelForm):
         if ordem <= 0:
             raise forms.ValidationError('O campo ordem deve ser maior que zero.')
         return ordem
+    
