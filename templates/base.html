@@ -104,7 +104,6 @@
 
     <script>
         $(document).ready(function() {
-            // Aplica a função de formatação em todos os campos com a classe .money
             $('.money').mask('000.000.000.000.000,00', {reverse: true});
 
             $('.data').mask('00/00/0000');
@@ -117,19 +116,15 @@
 
             $('.cpf').mask('000.000.000-00');
 
-            $('.inteiro').mask('0#');  // Campo para inteiros de qualquer tamanho
+            $('.inteiro').mask('0#');  
 
 
-            // Seleciona todas as listas de erro com a classe 'errorlist'
             $('.errorlist').each(function() {
-                // Adiciona as classes Bootstrap para alertas
                 $(this).addClass('alert alert-danger alert-dismissible');
 
-                // Adiciona o botão de fechar
                 $(this).append('<button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>');
             });
 
-            // Configura autocomplete para o campo da classe autocomplete
             $('.autocomplete').each(function() {
                  autoComplete(this);
             });
